@@ -2,7 +2,7 @@
 *.gz
 *.zip
 *.rar
-
+*.bak
 
 .gradle/
 build/
