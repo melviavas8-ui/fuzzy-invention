@@ -2,7 +2,7 @@
 #extension GL_ARB_separate_shader_objects : require
 
 #include <minecraft:fog.glsl>
-#include <sadnes:foliage_sway.glsl>
+#include <daamky:foliage_sway.glsl>
 layout(std140) uniform SadnesFoliage { vec4 FoliageWind; };
 #include <minecraft:globals.glsl>
 #include <minecraft:projection.glsl>
