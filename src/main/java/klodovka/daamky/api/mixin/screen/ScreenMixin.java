@@ -13,6 +13,7 @@ import klodovka.daamky.client.feature.impl.render.hand.HandOffset;
 import klodovka.daamky.client.render.GuiScale;
 import klodovka.daamky.client.render.RenderHooks;
 import klodovka.daamky.client.ui.clickgui.ClickGuiScreen;
+import klodovka.daamky.client.ui.lite.LiteClickGuiScreen;
 import klodovka.daamky.client.ui.menu.MainMenuScreen;
 import klodovka.daamky.client.ui.screen.LanguageScreen;
 import klodovka.daamky.client.ui.screen.ScreenElement;
@@ -24,6 +25,7 @@ public abstract class ScreenMixin implements ScreenElement {
     @Inject(method = "extractRenderStateWithTooltipAndSubtitles", at = @At("HEAD"))
     private void daamky$beginScreenRender(GuiGraphicsExtractor drawContext, int i, int i2, float f, CallbackInfo callbackInfo) {
         if ((Object)this instanceof ClickGuiScreen
+            || (Object)this instanceof LiteClickGuiScreen
             || (Object)this instanceof MainMenuScreen
             || (Object)this instanceof SettingsScreen
             || (Object)this instanceof LanguageScreen
@@ -35,6 +37,7 @@ public abstract class ScreenMixin implements ScreenElement {
     @Inject(method = "extractRenderStateWithTooltipAndSubtitles", at = @At("TAIL"))
     private void daamky$endScreenRender(GuiGraphicsExtractor drawContext, int i, int i2, float f, CallbackInfo callbackInfo) {
         if ((Object)this instanceof ClickGuiScreen
+            || (Object)this instanceof LiteClickGuiScreen
             || (Object)this instanceof MainMenuScreen
             || (Object)this instanceof SettingsScreen
             || (Object)this instanceof LanguageScreen

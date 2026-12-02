@@ -7,6 +7,7 @@ import klodovka.daamky.client.feature.Category;
 import klodovka.daamky.client.feature.Feature;
 import klodovka.daamky.client.feature.FeatureInfo;
 import klodovka.daamky.client.feature.Subcategory;
+import klodovka.daamky.client.ui.lite.LiteClickGuiScreen;
 
 @FeatureInfo(
     name = "ClickGui",
@@ -22,7 +23,7 @@ public final class ClickGui extends Feature {
     @EventHandler
     public void onMouseClick(ScreenMouseClickEvent screenMouseClickEvent) {
         if (screenMouseClickEvent.isPress() && screenMouseClickEvent.getScreen() == null && this.isBoundTo(screenMouseClickEvent.getButton())) {
-            mc.gui.setScreen(Daamky.getInstance().getClickGui());
+            mc.gui.setScreen(LiteClickGuiScreen.getInstance());
         }
     }
 }
