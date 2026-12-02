@@ -1,0 +1,21 @@
+package klodovka.daamky.client.network.packet;
+
+import klodovka.daamky.client.network.PacketBuffer;
+import klodovka.daamky.client.network.ServerboundPacket;
+import klodovka.daamky.client.network.listener.ServerMainPacketListener;
+
+public final class PartyDisbandPacket implements ServerboundPacket<ServerMainPacketListener> {
+    public PartyDisbandPacket() {
+    }
+
+    public PartyDisbandPacket(PacketBuffer packetBuffer) {
+    }
+
+    @Override
+    public void write(PacketBuffer packetBuffer) {
+    }
+
+    public void handle(ServerMainPacketListener serverMainPacketListener) {
+        serverMainPacketListener.party().onPartyDisband(this);
+    }
+}

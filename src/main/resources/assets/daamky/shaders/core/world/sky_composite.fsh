@@ -1,0 +1,11 @@
+#version 330
+#extension GL_ARB_separate_shader_objects : require
+
+uniform sampler2D Sampler0;
+
+layout(location = 0) in vec3 skyDir;
+layout(location = 0) out vec4 fragColor;
+
+void main() {
+    fragColor = texelFetch(Sampler0, ivec2(gl_FragCoord.xy), 0);
+}

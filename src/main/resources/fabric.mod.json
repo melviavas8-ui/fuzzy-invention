@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "daamky",
+  "version": "${version}",
+  "name": "Daamky",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "klodovka.daamky.client.DaamkyClientEntrypoint"
+    ],
+    "fabric-datagen": [
+      "klodovka.daamky.client.DaamkyDataGenerator"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "daamky.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "fabric-api": "*"
+  },
+  "breaks": {
+    "viafabric": "*"
+  }
+}

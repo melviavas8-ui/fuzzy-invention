@@ -1,0 +1,6 @@
+package klodovka.daamky.client.event.impl;
+
+import klodovka.daamky.client.event.Event;
+
+public final class WorldTickEvent extends Event {
+}
