@@ -222,8 +222,8 @@ public final class Daamky {
         ClickGuiScreen clickGuiScreen = new ClickGuiScreen();
         this.clickGui = clickGuiScreen;
         clickGuiScreen.ensureRows();
-        MainMenuScreen mainMenuScreen = new MainMenuScreen();
-        this.mainMenu = mainMenuScreen;
+        // Custom main menu is disabled: it renders a black screen on MobileGlues. Vanilla title screen is used instead.
+        this.mainMenu = null;
     }
 
     public void shutdown() {
